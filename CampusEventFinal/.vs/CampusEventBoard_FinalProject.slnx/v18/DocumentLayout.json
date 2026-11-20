@@ -3,8 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\campusevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\campusevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\eventinfopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\eventinfopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\createeventpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\createeventpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\createeventpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\createeventpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\eventinfopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\eventinfopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|c:\\users\\isaia\\desktop\\app development cita255-01\\campuseventboard_finalprojectcita255-01\\campuseventfinal\\campuseventboard_finalproject\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1C0E76FD-CC8B-913A-5F86-1553A3973618}|CampusEventBoard_FinalProject\\CampusEventBoard_FinalProject.csproj|solutionrelative:campuseventboard_finalproject\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,12 +63,155 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MainPage.xaml",
-              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\MainPage.xaml",
-              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\MainPage.xaml",
-              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\MainPage.xaml",
-              "RelativeToolTip": "CampusEventBoard_FinalProject\\MainPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\App.xaml.cs",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\App.xaml.cs",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:13:00.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\ProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\ProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\ProfilePage.xaml.cs",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\ProfilePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:04:01.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventInfoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\EventInfoPage.xaml",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\EventInfoPage.xaml",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\EventInfoPage.xaml",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\EventInfoPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-20T01:02:44.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateEventPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\CreateEventPage.xaml.cs",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\CreateEventPage.xaml.cs",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\CreateEventPage.xaml.cs",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\CreateEventPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:01:46.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateEventPage.xaml",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\CreateEventPage.xaml",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\CreateEventPage.xaml",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\CreateEventPage.xaml",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\CreateEventPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-12T16:27:14.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\AppShell.xaml.cs",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T00:57:37.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\ProfilePage.xaml",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\ProfilePage.xaml",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\ProfilePage.xaml",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\ProfilePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-12T16:20:06.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EventInfoPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\EventInfoPage.xaml.cs",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\EventInfoPage.xaml.cs",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\EventInfoPage.xaml.cs",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\EventInfoPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T16:16:43.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\AppShell.xaml",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\AppShell.xaml",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-12T16:14:56.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CampusEvents.cs",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\CampusEvents.cs",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\CampusEvents.cs",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\CampusEvents.cs",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\CampusEvents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:47:07.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\DashboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\DashboardPage.xaml.cs",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\DashboardPage.xaml.cs",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\DashboardPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T15:44:21.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardPage.xaml",
+              "DocumentMoniker": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\DashboardPage.xaml",
+              "RelativeDocumentMoniker": "CampusEventBoard_FinalProject\\DashboardPage.xaml",
+              "ToolTip": "C:\\Users\\isaia\\Desktop\\App Development CITA255-01\\CampusEventBoard_FinalProjectCITA255-01\\CampusEventFinal\\CampusEventBoard_FinalProject\\DashboardPage.xaml",
+              "RelativeToolTip": "CampusEventBoard_FinalProject\\DashboardPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-11T17:14:37.838Z",
               "EditorCaption": ""

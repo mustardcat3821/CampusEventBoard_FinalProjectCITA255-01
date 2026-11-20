@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CampusEventBoard_FinalProject.EventInfoPage"
+             Title="Event Info">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+
+            <Label x:Name="EventTitleLabel"
+                   Text="Select an event from the dashboard."
+                   FontSize="26"
+                   FontAttributes="Bold" />
+
+            <Label x:Name="HostLabel" />
+
+            <Label x:Name="DescriptionLabel" />
+
+            <Label x:Name="LocationLabel" />
+
+            <Label x:Name="DateLabel" />
+
+            <Button x:Name="RSVPButton"
+                    Text="RSVP"
+                    IsVisible="False"
+                    Clicked="OnRSVPClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

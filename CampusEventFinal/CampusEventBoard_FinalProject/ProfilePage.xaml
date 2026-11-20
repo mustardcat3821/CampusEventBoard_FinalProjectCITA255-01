@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CampusEventBoard_FinalProject.ProfilePage"
+             Title="Profile">
+
+    <Grid RowDefinitions="Auto,Auto,*,Auto" Padding="20" RowSpacing="10">
+
+        <Label Grid.Row="0"
+               Text="My RSVP'd Events"
+               FontSize="26"
+               FontAttributes="Bold" />
+
+        <Label Grid.Row="1"
+               Text="Events you RSVP to will show up here."
+               TextColor="Gray" />
+
+        <CollectionView Grid.Row="2"
+                        x:Name="SavedView"
+                        SelectionMode="Single">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <VerticalStackLayout Padding="10" Spacing="5">
+
+                        <Label Text="{Binding EventTitle}"
+                               FontSize="18"
+                               FontAttributes="Bold" />
+
+                        <Label Text="{Binding EventLocation, StringFormat='Location: {0}'}" />
+
+                        <Label Text="{Binding EventDate, StringFormat='Date: {0:MMM d, yyyy h:mm tt}'}" />
+
+                    </VerticalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+        <Button Grid.Row="3"
+                Text="Cancel Selected RSVP"
+                Clicked="OnRemoveClicked" />
+
+    </Grid>
+</ContentPage>

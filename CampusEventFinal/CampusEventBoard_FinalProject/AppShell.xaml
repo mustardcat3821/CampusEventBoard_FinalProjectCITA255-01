@@ -4,11 +4,30 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:CampusEventBoard_FinalProject"
-    Title="CampusEventBoard_FinalProject">
+    Title="Campus Event Board">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+    <TabBar>
+
+        <ShellContent
+            Title="Events"
+            Route="Dashboard"
+            ContentTemplate="{DataTemplate local:DashboardPage}" />
+
+        <ShellContent
+            Title="Event Info"
+            Route="EventInfo"
+            ContentTemplate="{DataTemplate local:EventInfoPage}" />
+
+        <ShellContent
+            Title="Profile"
+            Route="Profile"
+            ContentTemplate="{DataTemplate local:ProfilePage}" />
+
+        <ShellContent
+            Title="Create Event"
+            Route="CreateEvent"
+            ContentTemplate="{DataTemplate local:CreateEventPage}" />
+
+    </TabBar>
 
 </Shell>

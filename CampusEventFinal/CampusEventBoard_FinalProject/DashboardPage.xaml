@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CampusEventBoard_FinalProject.DashboardPage"
+             Title="Events">
+
+    <Grid RowDefinitions="Auto,Auto,*" Padding="20" RowSpacing="10">
+
+        <Label Grid.Row="0"
+               Text="Campus Event Board"
+               FontSize="26"
+               FontAttributes="Bold" />
+
+        <Label Grid.Row="1"
+               Text="Select an event to see its details and RSVP."
+               TextColor="Gray" />
+
+        <CollectionView Grid.Row="2"
+                        x:Name="EventView"
+                        ItemsSource="{Binding CampusEvents}"
+                        SelectionMode="Single"
+                        SelectionChanged="OnEventSelected">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <VerticalStackLayout Padding="10" Spacing="5">
+
+                        <Label Text="{Binding EventTitle}"
+                               FontSize="18"
+                               FontAttributes="Bold" />
+
+                        <Label Text="{Binding EventHost, StringFormat='Hosted by: {0}'}"
+                               FontSize="14"
+                               TextColor="Gray" />
+
+                        <Label Text="{Binding EventLocation, StringFormat='Location: {0}'}"
+                               FontSize="14" />
+
+                        <Label Text="{Binding EventDate, StringFormat='Date: {0:MMM d, yyyy h:mm tt}'}"
+                               FontSize="14" />
+
+                    </VerticalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+    </Grid>
+</ContentPage>
