@@ -51,7 +51,8 @@ public partial class CreateEventPage : ContentPage
             EventHost = HostEntry.Text.Trim(),
             EventDescription = DescriptionEntry.Text.Trim(),
             EventLocation = LocationEntry.Text.Trim(),
-            EventDate = eventDate
+            EventDate = eventDate,
+            IsUserCreated = true
         };
 
         App.AllEvents.Add(events);

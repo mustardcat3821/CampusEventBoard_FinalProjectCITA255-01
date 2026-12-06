@@ -13,4 +13,5 @@ public class CampusEvents
     public string EventLocation { get; set; } = "";
     public DateTime EventDate { get; set; } = DateTime.MinValue;
     public bool IsRSVPed { get; set; } = false;
+    public bool IsUserCreated { get; set; } = false;
 }

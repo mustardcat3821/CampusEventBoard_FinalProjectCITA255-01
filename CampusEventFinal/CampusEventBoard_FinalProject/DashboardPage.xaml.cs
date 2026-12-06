@@ -25,4 +25,25 @@ public partial class DashboardPage : ContentPage
 
         await Shell.Current.GoToAsync("//EventInfo");
     }
+
+    private void OnDeleteClicked(object sender, EventArgs e)
+    {
+        Button button = (Button)sender;
+        CampusEvents? events = button.BindingContext as CampusEvents;
+
+        if (events == null) return;
+        if (!events.IsUserCreated) return;
+
+        events.IsRSVPed = false;
+
+        App.SavedEvents.Remove(events);
+        App.AllEvents.Remove(events);
+
+        if (App.SelectedEvent == events)
+        {
+            App.SelectedEvent = null;
+        }
+
+        App.SaveEvents();
+    }
 }

@@ -1,6 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:CampusEventBoard_FinalProject"
              x:Class="CampusEventBoard_FinalProject.DashboardPage"
              Title="Events">
 
@@ -23,23 +24,20 @@
 
             <CollectionView.ItemTemplate>
                 <DataTemplate>
-                    <VerticalStackLayout Padding="10" Spacing="5">
 
-                        <Label Text="{Binding EventTitle}"
-                               FontSize="18"
-                               FontAttributes="Bold" />
+                    <Grid ColumnDefinitions="*,Auto"
+                          ColumnSpacing="10">
 
-                        <Label Text="{Binding EventHost, StringFormat='Hosted by: {0}'}"
-                               FontSize="14"
-                               TextColor="Gray" />
+                        <local:EventCard Grid.Column="0" />
 
-                        <Label Text="{Binding EventLocation, StringFormat='Location: {0}'}"
-                               FontSize="14" />
+                        <Button Grid.Column="1"
+                                Text="Delete Event"
+                                IsEnabled="{Binding IsUserCreated}"
+                                VerticalOptions="Center"
+                                Clicked="OnDeleteClicked" />
 
-                        <Label Text="{Binding EventDate, StringFormat='Date: {0:MMM d, yyyy h:mm tt}'}"
-                               FontSize="14" />
+                    </Grid>
 
-                    </VerticalStackLayout>
                 </DataTemplate>
             </CollectionView.ItemTemplate>
 

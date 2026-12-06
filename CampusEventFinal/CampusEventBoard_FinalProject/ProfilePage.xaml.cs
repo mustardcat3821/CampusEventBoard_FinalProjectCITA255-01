@@ -1,11 +1,15 @@
+using System.Collections.ObjectModel;
+
 namespace CampusEventBoard_FinalProject;
 
 public partial class ProfilePage : ContentPage
 {
+    public ObservableCollection<CampusEvents> SavedEvents { get; } = App.SavedEvents;
+
     public ProfilePage()
     {
         InitializeComponent();
-        SavedView.ItemsSource = App.SavedEvents;
+        BindingContext = this;
     }
 
     private async void OnRemoveClicked(object sender, EventArgs e)
